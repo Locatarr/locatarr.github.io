@@ -262,6 +262,11 @@
 			"name": "Wizarr",
 			"description": "An automatic invitation system for Plex, Jellyfin, Emby, AudiobookShelf, Komga, Kavita and Romm",
 			"github_slug": "Wizarrrr/wizarr"
-		}
+		},
+		{
+		    "name": "VODUM",
+		    "description": "Self-hosted Plex and Jellyfin management platform with multi-server monitoring, user management, automated collections, media requests, and Radarr/Sonarr integration.",
+		    "github_slug": "Nexius2/VODUM"
+		},
 	]
 }
