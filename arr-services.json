@@ -212,6 +212,11 @@
 			"github_slug": "toddrob99/searcharr"
 		},
 		{
+			"name": "Seasonarr",
+			"description": "Schedules seasonal downloads and off-season file deletion for tagged Radarr movies and Sonarr series.",
+			"github_slug": "taylorcjensen/seasonarr"
+		},
+		{
 			"name": "Seerr",
 			"description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
 			"github_slug": "seerr-team/seerr"
